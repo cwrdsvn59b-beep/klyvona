@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wine: #3c1220;
+  --color-wine-soft: #5c2436;
+  --color-cream: #f6f0e4;
+  --color-gold: #c4a15a;
+  --color-mist: #e4d3b8;
+  --color-ink: #2a1218;
+  --font-display: Georgia, "Iowan Old Style", Palatino, "Palatino Linotype",
+    "Times New Roman", serif;
+  --font-sans: "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--color-wine);
+    color: var(--color-cream);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .card-ratio {
+    aspect-ratio: 2 / 3.2;
+  }
+
+  .portrait-ratio {
+    aspect-ratio: 3 / 4;
+  }
+
+  .card-shadow {
+    box-shadow: 0 8px 20px rgb(0 0 0 / 0.28);
+  }
+}
+
+:lang(he) {
+  --font-display: "Times New Roman", David, "Noto Serif Hebrew", serif;
+  --font-sans: Arial, "Segoe UI", "Noto Sans Hebrew", "Helvetica Neue", sans-serif;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise {
+  animation: rise 420ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}
