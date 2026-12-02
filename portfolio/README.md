@@ -12,22 +12,22 @@ The Blueprint diagrams omit operational settings and credentials. They document 
 
 ## Individual repositories
 
-The repositories below are private. GitHub requires repository access to open them. This index records their locations. Documentation and source review are still in progress.
+The repositories below are private. GitHub requires repository access to open them. Each link opens the project’s English documentation. Make projects include reviewed workflow diagrams. Application source and runtime verification are tracked in the project documentation.
 
-- [KLYVONA Posts](https://github.com/cwrdsvn59b-beep/klyvona-posts)
-- [KLYVONA Reels](https://github.com/cwrdsvn59b-beep/klyvona-reels)
-- [KLYVONA for Clients](https://github.com/cwrdsvn59b-beep/klyvona-for-clients)
-- [KLYVONA Connect](https://github.com/cwrdsvn59b-beep/klyvona-connect)
-- [Sofia Morozova](https://github.com/cwrdsvn59b-beep/sofia-morozova)
-- [Dr Mark Astro](https://github.com/cwrdsvn59b-beep/dr-mark-astro)
-- [Dr Mark Astro Book Shop](https://github.com/cwrdsvn59b-beep/dr-mark-astro-book-shop)
-- [TilHaMovil Posts](https://github.com/cwrdsvn59b-beep/tilhamovil-posts)
-- [TilHaMovil Reels](https://github.com/cwrdsvn59b-beep/tilhamovil-reels)
-- [AI Voice Secretary](https://github.com/cwrdsvn59b-beep/ai-voice-secretary)
-- [TilHaMovil Zadarma Lookup](https://github.com/cwrdsvn59b-beep/tilhamovil-zadarma-lookup)
-- [Between Us](https://github.com/cwrdsvn59b-beep/mezhdu-nami)
-- [TilHaMovil Shifts](https://github.com/cwrdsvn59b-beep/tilhamovil-shifts)
-- [Kids Zoo](https://github.com/cwrdsvn59b-beep/-kids-zoo-pilot)
+- [KLYVONA Posts](https://github.com/cwrdsvn59b-beep/klyvona-posts/blob/main/portfolio/README.md)
+- [KLYVONA Reels](https://github.com/cwrdsvn59b-beep/klyvona-reels/blob/main/portfolio/README.md)
+- [KLYVONA for Clients](https://github.com/cwrdsvn59b-beep/klyvona-for-clients/blob/main/portfolio/README.md)
+- [KLYVONA Connect](https://github.com/cwrdsvn59b-beep/klyvona-connect/blob/main/portfolio/README.md)
+- [Sofia Morozova](https://github.com/cwrdsvn59b-beep/sofia-morozova/blob/main/portfolio/README.md)
+- [Dr Mark Astro](https://github.com/cwrdsvn59b-beep/dr-mark-astro/blob/main/portfolio/README.md)
+- [Dr Mark Astro Book Shop](https://github.com/cwrdsvn59b-beep/dr-mark-astro-book-shop/blob/main/portfolio/README.md)
+- [TilHaMovil Posts](https://github.com/cwrdsvn59b-beep/tilhamovil-posts/blob/main/portfolio/README.md)
+- [TilHaMovil Reels](https://github.com/cwrdsvn59b-beep/tilhamovil-reels/blob/main/portfolio/README.md)
+- [AI Voice Secretary](https://github.com/cwrdsvn59b-beep/ai-voice-secretary/blob/main/portfolio/README.md)
+- [TilHaMovil Zadarma Lookup](https://github.com/cwrdsvn59b-beep/tilhamovil-zadarma-lookup/blob/main/portfolio/README.md)
+- [Between Us](https://github.com/cwrdsvn59b-beep/mezhdu-nami/blob/main/portfolio/README.md)
+- [TilHaMovil Shifts](https://github.com/cwrdsvn59b-beep/tilhamovil-shifts/blob/main/portfolio/README.md)
+- [Kids Zoo](https://github.com/cwrdsvn59b-beep/-kids-zoo-pilot/blob/main/portfolio/README.md)
 
 ## Additional projects
 
