@@ -1,0 +1,111 @@
+{
+  "name": "Klyvona for Clients",
+  "flow": [
+    {
+      "id": 2,
+      "module": "google-sheets:makeAPICall",
+      "version": 2
+    },
+    {
+      "id": 3,
+      "module": "openai-gpt-3:askAnything",
+      "version": 1
+    },
+    {
+      "id": 4,
+      "module": "openai-gpt-3:askAnything",
+      "version": 1
+    },
+    {
+      "id": 5,
+      "module": "json:ParseJSON",
+      "version": 1
+    },
+    {
+      "id": 20,
+      "module": "google-drive:getAFile",
+      "version": 4
+    },
+    {
+      "id": 29,
+      "module": "http:MakeRequest",
+      "version": 4
+    },
+    {
+      "id": 35,
+      "module": "util:FunctionSleep",
+      "version": 1
+    },
+    {
+      "id": 33,
+      "module": "http:MakeRequest",
+      "version": 4
+    },
+    {
+      "id": 43,
+      "module": "http:DownloadFile",
+      "version": 4
+    },
+    {
+      "id": 8,
+      "module": "google-drive:uploadAFile",
+      "version": 4
+    },
+    {
+      "id": 9,
+      "module": "google-drive:shareAFileFolder",
+      "version": 4
+    },
+    {
+      "id": 37,
+      "module": "cloudinary:UploadResource",
+      "version": 1
+    },
+    {
+      "id": 10,
+      "module": "cloudinary:UploadResource",
+      "version": 1
+    },
+    {
+      "id": 58,
+      "module": "piapi-kling:Image2VideoFrames",
+      "version": 1
+    },
+    {
+      "id": 75,
+      "module": "builtin:BasicRouter",
+      "version": 1,
+      "routes": [
+        {
+          "flow": [
+            {
+              "id": 72,
+              "module": "facebook-pages:UploadVideo",
+              "version": 6
+            },
+            {
+              "id": 50,
+              "module": "instagram-business:CreateAReelPost",
+              "version": 1
+            },
+            {
+              "id": 52,
+              "module": "http:MakeRequest",
+              "version": 4
+            },
+            {
+              "id": 53,
+              "module": "http:MakeRequest",
+              "version": 4
+            },
+            {
+              "id": 54,
+              "module": "http:MakeRequest",
+              "version": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
