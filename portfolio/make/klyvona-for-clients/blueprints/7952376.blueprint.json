@@ -1,0 +1,65 @@
+{
+  "name": "Klyvona client onboarding",
+  "flow": [
+    {
+      "id": 1,
+      "module": "gateway:CustomWebHook",
+      "version": 1
+    },
+    {
+      "id": 2,
+      "module": "builtin:BasicRouter",
+      "version": 1,
+      "routes": [
+        {
+          "flow": [
+            {
+              "id": 3,
+              "module": "google-sheets:filterRows",
+              "version": 2
+            },
+            {
+              "id": 5,
+              "module": "builtin:BasicRouter",
+              "version": 1,
+              "routes": [
+                {
+                  "flow": [
+                    {
+                      "id": 6,
+                      "module": "google-sheets:updateRow",
+                      "version": 2
+                    }
+                  ]
+                },
+                {
+                  "flow": [
+                    {
+                      "id": 7,
+                      "module": "google-sheets:addRow",
+                      "version": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "flow": [
+            {
+              "id": 4,
+              "module": "google-sheets:filterRows",
+              "version": 2
+            },
+            {
+              "id": 11,
+              "module": "google-sheets:updateRow",
+              "version": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
