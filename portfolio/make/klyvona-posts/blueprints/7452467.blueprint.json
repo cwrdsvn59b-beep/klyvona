@@ -1,0 +1,85 @@
+{
+  "name": "Klyvona ai1",
+  "flow": [
+    {
+      "id": 2,
+      "module": "google-sheets:makeAPICall",
+      "version": 2
+    },
+    {
+      "id": 3,
+      "module": "openai-gpt-3:askAnything",
+      "version": 1
+    },
+    {
+      "id": 4,
+      "module": "openai-gpt-3:askAnything",
+      "version": 1
+    },
+    {
+      "id": 5,
+      "module": "json:ParseJSON",
+      "version": 1
+    },
+    {
+      "id": 6,
+      "module": "openai-gpt-3:askAnything",
+      "version": 1
+    },
+    {
+      "id": 7,
+      "module": "openai-gpt-3:GenerateImage",
+      "version": 1
+    },
+    {
+      "id": 8,
+      "module": "google-drive:uploadAFile",
+      "version": 4
+    },
+    {
+      "id": 9,
+      "module": "google-drive:shareAFileFolder",
+      "version": 4
+    },
+    {
+      "id": 10,
+      "module": "cloudinary:UploadResource",
+      "version": 1
+    },
+    {
+      "id": 17,
+      "module": "cloudinary:TransformResource",
+      "version": 1
+    },
+    {
+      "id": 11,
+      "module": "google-sheets:addRow",
+      "version": 2
+    },
+    {
+      "id": 12,
+      "module": "facebook-pages:CreatePostWithPhotos",
+      "version": 6
+    },
+    {
+      "id": 13,
+      "module": "instagram-business:CreatePostPhoto",
+      "version": 1
+    },
+    {
+      "id": 14,
+      "module": "http:MakeRequest",
+      "version": 4
+    },
+    {
+      "id": 15,
+      "module": "http:MakeRequest",
+      "version": 4
+    },
+    {
+      "id": 16,
+      "module": "http:MakeRequest",
+      "version": 4
+    }
+  ]
+}
