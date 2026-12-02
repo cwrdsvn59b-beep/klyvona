@@ -1,0 +1,74 @@
+{
+  "name": "Klyvona ai video",
+  "flow": [
+    {
+      "id": 1,
+      "module": "placeholder:Placeholder"
+    },
+    {
+      "id": 2,
+      "module": "google-sheets:makeAPICall",
+      "version": 2
+    },
+    {
+      "id": 3,
+      "module": "openai-gpt-3:askAnything",
+      "version": 1
+    },
+    {
+      "id": 4,
+      "module": "openai-gpt-3:askAnything",
+      "version": 1
+    },
+    {
+      "id": 5,
+      "module": "json:ParseJSON",
+      "version": 1
+    },
+    {
+      "id": 19,
+      "module": "openai-gpt-3:askAnything",
+      "version": 1
+    },
+    {
+      "id": 23,
+      "module": "piapi-kling:text2video",
+      "version": 1
+    },
+    {
+      "id": 94,
+      "module": "cloudinary:UploadResource",
+      "version": 1
+    },
+    {
+      "id": 97,
+      "module": "cloudinary:TransformResource",
+      "version": 1
+    },
+    {
+      "id": 92,
+      "module": "facebook-pages:UploadVideo",
+      "version": 6
+    },
+    {
+      "id": 90,
+      "module": "instagram-business:CreateAReelPost",
+      "version": 1
+    },
+    {
+      "id": 87,
+      "module": "http:MakeRequest",
+      "version": 4
+    },
+    {
+      "id": 88,
+      "module": "http:MakeRequest",
+      "version": 4
+    },
+    {
+      "id": 89,
+      "module": "http:MakeRequest",
+      "version": 4
+    }
+  ]
+}
